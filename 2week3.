@@ -1,0 +1,12 @@
+#include<stdio.h>
+#inckude<conio.h>
+main()
+{
+int x;
+char a;
+float b;
+printf("enter x,a and b values");
+scanf("%d %d %c %f",&x,&a,&b);
+printf("x value is:%d\n a value is :%c\n b value is :%f,x,a,b);
+getch();
+}
