@@ -1,0 +1,9 @@
+#include<stdio.h>
+#include<conio.h>
+main()
+{
+int x,y;
+printf ("enter x and y values");
+scanf("%d %d",&x,&y);
+printf ("x val is:%d\n y vali is:%d",x,y);
+}
